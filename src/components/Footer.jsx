@@ -1,0 +1,75 @@
+const NAV_MAP = {
+  home: '#home',
+  vehicles: '#vehicles',
+  charging: '#charging',
+  business: '#business',
+  about: '#about',
+  app: '#app',
+  contact: '#contact'
+};
+
+export function Footer({ footer }) {
+  const year = new Date().getFullYear();
+
+  return (
+    <footer className="footer">
+      <div className="container">
+        <div className="footer__grid">
+          <div>
+            <a className="logo" href="#home">
+              <b>K</b>OROL
+            </a>
+            <p className="footer__desc">{footer.brand.tagline}</p>
+            <div className="socials">
+              {footer.brand.socials.map((s) => (
+                <a key={s.label} href={s.url || '#'} aria-label={s.label}>
+                  {s.label}
+                </a>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <h4>{footer.explore.title}</h4>
+            <ul>
+              {footer.explore.links.map((item) => (
+                <li key={item.label}>
+                  <a href={NAV_MAP[item.nav] || '#home'}>{item.label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h4>{footer.company.title}</h4>
+            <ul>
+              {footer.company.links.map((item) => (
+                <li key={item.label}>
+                  <a href={NAV_MAP[item.nav] || '#home'}>{item.label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h4>{footer.contact.title}</h4>
+            <ul>
+              {footer.contact.links.map((item) => (
+                <li key={item.label}>
+                  <a href={NAV_MAP[item.nav] || '#contact'}>{item.label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <div className="footer__bottom">
+          <span>
+            © {year} {footer.copyright.name}. All rights reserved.
+          </span>
+          <span>{footer.copyright.legal}</span>
+        </div>
+      </div>
+    </footer>
+  );
+}

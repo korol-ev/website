@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { KorolLogo } from './KorolLogo';
 
 const NAV_ITEMS = [
   { id: 'home', label: 'Home' },
@@ -34,7 +35,7 @@ export function Navbar({ activeSection }) {
       <header className={`nav${isScrolled ? ' is-scrolled' : ''}`} id="siteNav">
         <div className="nav__inner">
           <a className="logo" href="#home" aria-label="KOROL Home">
-            <b>K</b>OROL
+            <KorolLogo height={34} />
           </a>
           <nav className="nav__links" aria-label="Primary Navigation">
             {NAV_ITEMS.map((item) => (
@@ -47,9 +48,6 @@ export function Navbar({ activeSection }) {
               </a>
             ))}
           </nav>
-          <a className="btn" href="#app">
-            Explore the App ↗
-          </a>
           <button
             className="menu-btn"
             type="button"
@@ -79,9 +77,6 @@ export function Navbar({ activeSection }) {
             {item.label}
           </a>
         ))}
-        <a className="btn" href="#app" onClick={() => setDrawerOpen(false)}>
-          Explore the App ↗
-        </a>
       </div>
     </>
   );

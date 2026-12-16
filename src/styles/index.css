@@ -4,25 +4,25 @@
    ========================================================================== */
 
 :root {
-  --bg: #070b13;
-  --bg-1: #0c1220;
-  --bg-2: #11192b;
-  --bg-3: #172238;
-  --surface: rgba(10, 16, 28, 0.78);
-  --surface-strong: rgba(10, 16, 28, 0.88);
-  --line: rgba(255, 255, 255, 0.1);
-  --line-2: rgba(255, 255, 255, 0.18);
-  --lime: #c8f542;
-  --lime-2: #d8fa6c;
-  --lime-ink: #c8f542;
-  --lime-dim: rgba(200, 245, 66, 0.12);
-  --lime-line: rgba(200, 245, 66, 0.34);
-  --cyan: #22d3ee;
-  --cyan-dim: rgba(34, 211, 238, 0.14);
-  --cyan-line: rgba(34, 211, 238, 0.42);
+  --bg: #0b0518;
+  --bg-1: #13092b;
+  --bg-2: #1d0e42;
+  --bg-3: #2a145c;
+  --surface: rgba(15, 7, 36, 0.78);
+  --surface-strong: rgba(15, 7, 36, 0.9);
+  --line: rgba(196, 181, 253, 0.14);
+  --line-2: rgba(196, 181, 253, 0.24);
+  --lime: #a855f7;
+  --lime-2: #c084fc;
+  --lime-ink: #c084fc;
+  --lime-dim: rgba(168, 85, 247, 0.16);
+  --lime-line: rgba(168, 85, 247, 0.42);
+  --cyan: #f59e0b;
+  --cyan-dim: rgba(245, 158, 11, 0.15);
+  --cyan-line: rgba(245, 158, 11, 0.44);
   --txt: #f8fafc;
-  --txt-2: #cbd5e1;
-  --txt-3: #94a3b8;
+  --txt-2: #e2d9f3;
+  --txt-3: #a79bc2;
   --display: var(--font-outfit), 'Outfit', sans-serif;
   --body: var(--font-inter), 'Inter', sans-serif;
   --max: 1200px;

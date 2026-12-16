@@ -1,3 +1,5 @@
+import { KorolLogo } from './KorolLogo';
+
 const NAV_MAP = {
   home: '#home',
   vehicles: '#vehicles',
@@ -16,8 +18,8 @@ export function Footer({ footer }) {
       <div className="container">
         <div className="footer__grid">
           <div>
-            <a className="logo" href="#home">
-              <b>K</b>OROL
+            <a className="logo" href="#home" aria-label="KOROL Home">
+              <KorolLogo height={38} />
             </a>
             <p className="footer__desc">{footer.brand.tagline}</p>
             <div className="socials">

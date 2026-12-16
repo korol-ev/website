@@ -14,10 +14,10 @@ export const FALLBACK_CONTENT = {
       button2Label: 'Supported EVs'
     },
     stats: [
-      { value: '240 kW Max', label: 'Dual-port DC fast tower' },
-      { value: 'Tap & Charge', label: 'Touchscreen & NFC reader' },
-      { value: 'CCS2 Smart Lock', label: 'Cyan port handshake' },
-      { value: 'Active Pulse', label: 'Liquid-cooled power flow' }
+      { value: '240 kW Max', label: 'Dual-port CCS2 fast tower' },
+      { value: 'BIS & CMVR', label: 'Certified Made-for-India hardware' },
+      { value: 'OCPP 2.0.1', label: 'Open CMS & OCPI roaming ready' },
+      { value: '99.4% Uptime', label: 'Liquid-cooled 24/7 telemetry' }
     ],
     partners: {
       eyebrow: 'Trusted By',
@@ -63,26 +63,26 @@ export const FALLBACK_CONTENT = {
       items: [
         {
           power: '240 kW',
-          title: 'Ultra-Fast Dual DC',
-          desc: 'Liquid-cooled dual-gun tower powering 800V SUVs and highway corridors in minutes.',
+          title: 'KOROL Blaze Ultra 240',
+          desc: 'Liquid-cooled dual-gun CCS2 tower powering 800V SUVs, highway corridors, and commercial e-buses.',
           imageUrl: '/assets/images/1792569566392-k1.png'
         },
         {
           power: '180 kW',
-          title: 'Fast Urban DC',
-          desc: 'High-turnover dual-bay fast charging built for retail plazas and city hubs.',
+          title: 'KOROL Storm DC 180',
+          desc: 'High-turnover dual-bay fast charging built for retail plazas, malls, and city hubs.',
           imageUrl: '/assets/images/1792569601109-k3.png'
         },
         {
           power: '120 kW',
-          title: 'Fleet & Commuter DC',
-          desc: 'Balanced rapid top-ups for daily electric crossovers, taxis, and delivery vans.',
+          title: 'KOROL Fleet DC 120',
+          desc: 'Balanced rapid top-ups for Tata, Mahindra, MG, BYD fleets, taxis, and delivery vans.',
           imageUrl: '/assets/images/1792569639369-k2.png'
         },
         {
-          power: '60 kW',
-          title: 'Destination AC / DC',
-          desc: 'Compact pedestal for workplaces, hotels, and extended parking stays.',
+          power: '22 kW / 7.4 kW',
+          title: 'KOROL Flow AC',
+          desc: 'Compact Type-2 & LEVAC pedestal for workplaces, apartments, hotels, and 2W/3W/4W stays.',
           imageUrl: '/assets/images/1792569654450-k5.png'
         }
       ]

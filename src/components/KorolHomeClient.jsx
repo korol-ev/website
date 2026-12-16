@@ -15,6 +15,7 @@ import { ChargingSection } from './ChargingSection';
 import { BusinessSection } from './BusinessSection';
 import { AboutSection } from './AboutSection';
 import { AppShowcase } from './AppShowcase';
+import { WhatsAppWidget } from './WhatsAppWidget';
 import { ContactSection } from './ContactSection';
 import { Footer } from './Footer';
 
@@ -163,6 +164,7 @@ export function KorolHomeClient({ initialContent }) {
         />
       </main>
       <Footer footer={content.footer} />
+      <WhatsAppWidget />
     </>
   );
 }

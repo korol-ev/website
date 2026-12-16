@@ -1,17 +1,10 @@
-import { Inter, Outfit } from 'next/font/google';
+import { DM_Sans } from 'next/font/google';
 import '../styles/index.css';
 
-const inter = Inter({
+const dmSans = DM_Sans({
   subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
-  variable: '--font-inter',
-  display: 'swap'
-});
-
-const outfit = Outfit({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800', '900'],
-  variable: '--font-outfit',
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-dm-sans',
   display: 'swap'
 });
 
@@ -33,7 +26,7 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${inter.variable} ${outfit.variable}`}>
+    <html lang="en" className={dmSans.variable}>
       <head>
         <link rel="preload" as="image" href="/frames/ezgif-frame-001.jpg?v=2" />
       </head>

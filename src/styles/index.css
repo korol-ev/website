@@ -4,27 +4,27 @@
    ========================================================================== */
 
 :root {
-  --bg: #0b0518;
-  --bg-1: #13092b;
-  --bg-2: #1d0e42;
-  --bg-3: #2a145c;
-  --surface: rgba(15, 7, 36, 0.78);
-  --surface-strong: rgba(15, 7, 36, 0.9);
-  --line: rgba(196, 181, 253, 0.14);
-  --line-2: rgba(196, 181, 253, 0.24);
-  --lime: #a855f7;
-  --lime-2: #c084fc;
-  --lime-ink: #c084fc;
-  --lime-dim: rgba(168, 85, 247, 0.16);
-  --lime-line: rgba(168, 85, 247, 0.42);
-  --cyan: #f59e0b;
-  --cyan-dim: rgba(245, 158, 11, 0.15);
-  --cyan-line: rgba(245, 158, 11, 0.44);
-  --txt: #f8fafc;
-  --txt-2: #e2d9f3;
-  --txt-3: #a79bc2;
-  --display: var(--font-outfit), 'Outfit', sans-serif;
-  --body: var(--font-inter), 'Inter', sans-serif;
+  --bg: #141112;
+  --bg-1: #201c1d;
+  --bg-2: #2a2426;
+  --bg-3: #362e31;
+  --surface: rgba(32, 28, 29, 0.8);
+  --surface-strong: rgba(32, 28, 29, 0.92);
+  --line: rgba(255, 255, 255, 0.12);
+  --line-2: rgba(125, 103, 193, 0.34);
+  --lime: #7d67c1;
+  --lime-2: #9b87d6;
+  --lime-ink: #cde7aa;
+  --lime-dim: rgba(125, 103, 193, 0.16);
+  --lime-line: rgba(125, 103, 193, 0.42);
+  --cyan: #ebb76e;
+  --cyan-dim: rgba(235, 183, 110, 0.16);
+  --cyan-line: rgba(203, 117, 91, 0.45);
+  --txt: #ffffff;
+  --txt-2: #e7e3e8;
+  --txt-3: #a9a1ad;
+  --display: var(--font-dm-sans), 'DM Sans', sans-serif;
+  --body: var(--font-dm-sans), 'DM Sans', sans-serif;
   --max: 1200px;
   --nav-h: 72px;
   --r: 14px;

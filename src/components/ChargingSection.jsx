@@ -38,7 +38,7 @@ function AnimatedPower({ powerText }) {
   }, [powerText, target]);
 
   return (
-    <div className="station-card__power" ref={ref}>
+    <div className="station-tier__power" ref={ref}>
       {display}
     </div>
   );
@@ -46,7 +46,7 @@ function AnimatedPower({ powerText }) {
 
 export function ChargingSection({ stations, charging, process, technology }) {
   return (
-    <section className="section" id="charging">
+    <section className="section section--band" id="charging">
       <div className="container">
         <div className="section-head reveal">
           <div>
@@ -55,51 +55,62 @@ export function ChargingSection({ stations, charging, process, technology }) {
             <p className="sub">{stations.subtitle}</p>
           </div>
         </div>
-        <div className="stations-grid">
+
+        <div className="stations-showcase">
           {stations.items.map((s) => {
             const imgSrc = s.imageUrl && !s.imageUrl.startsWith('/') ? `/${s.imageUrl}` : s.imageUrl;
             return (
-              <article className="station-card reveal" key={s.title}>
+              <article className="station-tier reveal" key={s.title}>
                 {imgSrc && (
-                  <div className="station-card__img">
+                  <div className="station-tier__pedestal">
                     <img src={imgSrc} alt={`${s.title} ${s.power}`} loading="lazy" />
                   </div>
                 )}
                 <AnimatedPower powerText={s.power} />
-                <div className="station-card__title">{s.title}</div>
-                <div className="station-card__desc">{s.desc}</div>
+                <div className="station-tier__title">{s.title}</div>
+                <div className="station-tier__desc">{s.desc}</div>
               </article>
             );
           })}
         </div>
 
-        <div className="section-head reveal" style={{ marginTop: '64px', marginBottom: '18px' }}>
+        <div className="section-head reveal" style={{ marginTop: '88px', marginBottom: '28px' }}>
           <div>
             <span className="eyebrow">{charging.eyebrow}</span>
             <h2>{charging.title}</h2>
             <p className="sub">{charging.subtitle}</p>
           </div>
         </div>
-        <div className="charging-grid">
-          {charging.items.map((c, idx) => (
-            <article className="charge-card reveal" key={c.title}>
-              <span className="charge-card__badge">{idx === 0 ? 'AC' : 'DC FAST'}</span>
-              <h3>{c.title}</h3>
-              <p>{c.text}</p>
-              {c.linkLabel && <a href="#contact">{c.linkLabel}</a>}
-            </article>
-          ))}
+        <div className="split-columns">
+          {charging.items.map((c) => {
+            const isAc = c.title.toLowerCase().includes('ac');
+            return (
+              <article className="split-column reveal" key={c.title}>
+                <span className="charge-badge">{isAc ? 'AC' : 'DC FAST'}</span>
+                <h3>{c.title}</h3>
+                <p>{c.text}</p>
+                {c.linkLabel && (
+                  <a className="text-link" href="#contact">
+                    {c.linkLabel}
+                  </a>
+                )}
+              </article>
+            );
+          })}
         </div>
 
-        <div className="section-head reveal" style={{ marginTop: '64px', marginBottom: '18px' }}>
+        <div className="section-head reveal" style={{ marginTop: '88px', marginBottom: '28px' }}>
           <div>
             <span className="eyebrow">{process.eyebrow}</span>
             <h2>{process.title}</h2>
           </div>
         </div>
-        <div className="tech-grid">
-          {process.items.map((p) => (
-            <article className="tech-card reveal" key={p.title}>
+        <div className="timeline-track">
+          {process.items.map((p, idx) => (
+            <article className="timeline-step reveal" key={p.title}>
+              <div className="timeline-step__node" aria-hidden="true">
+                <span>0{idx + 1}</span>
+              </div>
               <span className="eyebrow">{p.eyebrow}</span>
               <h3>{p.title}</h3>
               <p>{p.text}</p>
@@ -107,15 +118,15 @@ export function ChargingSection({ stations, charging, process, technology }) {
           ))}
         </div>
 
-        <div className="section-head reveal" style={{ marginTop: '64px', marginBottom: '18px' }}>
+        <div className="section-head reveal" style={{ marginTop: '88px', marginBottom: '28px' }}>
           <div>
             <span className="eyebrow">{technology.eyebrow}</span>
             <h2>{technology.title}</h2>
           </div>
         </div>
-        <div className="tech-grid">
+        <div className="editorial-columns">
           {technology.items.map((t) => (
-            <article className="tech-card reveal" key={t.title}>
+            <article className="editorial-col reveal" key={t.title}>
               <span className="eyebrow">{t.eyebrow}</span>
               <h3>{t.title}</h3>
               <p>{t.text}</p>

@@ -1,7 +1,7 @@
 export function AboutSection({ about, cta }) {
   return (
     <>
-      <section className="section" id="about">
+      <section className="section section--band" id="about">
         <div className="container">
           <div className="section-head reveal">
             <div>
@@ -10,9 +10,9 @@ export function AboutSection({ about, cta }) {
               <p className="sub">{about.hero.subtitle}</p>
             </div>
           </div>
-          <div className="tech-grid">
+          <div className="editorial-columns">
             {about.hero.values.map((v) => (
-              <article className="tech-card reveal" key={v.title}>
+              <article className="editorial-col reveal" key={v.title}>
                 <span className="eyebrow">{v.eyebrow}</span>
                 <h3>{v.title}</h3>
                 <p>{v.text}</p>

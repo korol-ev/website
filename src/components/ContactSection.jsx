@@ -48,7 +48,7 @@ export function ContactSection({ cta, vehiclesCtaSubtitle, formCopy }) {
   }
 
   return (
-    <section className="section" id="contact">
+    <section className="section section--band" id="contact">
       <div className="container business-grid">
         <div className="reveal">
           <span className="eyebrow">{cta.eyebrow}</span>

@@ -1,6 +1,6 @@
 export function BusinessSection({ business, testimonials }) {
   return (
-    <section className="section section--alt" id="business">
+    <section className="section section--band" id="business">
       <div className="container">
         <div className="section-head reveal">
           <div>
@@ -13,9 +13,9 @@ export function BusinessSection({ business, testimonials }) {
           </a>
         </div>
 
-        <div className="app-benefits" style={{ marginTop: 0 }}>
+        <div className="benefit-columns">
           {business.benefits.map((b) => (
-            <div className="benefit reveal" key={b.title}>
+            <div className="benefit-row reveal" key={b.title}>
               <span className="benefit__check" aria-hidden="true">✓</span>
               <p>
                 <strong>{b.title}</strong>
@@ -25,16 +25,17 @@ export function BusinessSection({ business, testimonials }) {
           ))}
         </div>
 
-        <div className="section-head reveal" style={{ marginTop: '68px', marginBottom: '18px' }}>
+        <div className="section-head reveal" style={{ marginTop: '84px', marginBottom: '28px' }}>
           <div>
             <span className="eyebrow">{testimonials.eyebrow}</span>
             <h2>{testimonials.title}</h2>
           </div>
         </div>
-        <div className="testimonials-grid">
+        <div className="pull-quotes">
           {testimonials.items.map((t) => (
-            <blockquote className="quote reveal" key={t.name}>
-              <p>“{t.quote}”</p>
+            <blockquote className="pull-quote reveal" key={t.name}>
+              <span className="pull-quote__mark" aria-hidden="true">“</span>
+              <p>{t.quote}</p>
               <div className="quote__who">
                 <div className="avatar" aria-hidden="true">
                   {t.initials}

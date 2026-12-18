@@ -1,13 +1,14 @@
+import Link from 'next/link';
 import { KorolLogo } from './KorolLogo';
 
 const NAV_MAP = {
-  home: '#home',
-  vehicles: '#vehicles',
-  charging: '#charging',
-  business: '#business',
-  about: '#about',
-  app: '#app',
-  contact: '#contact'
+  home: '/',
+  vehicles: '/vehicles',
+  charging: '/charging',
+  business: '/business',
+  about: '/about',
+  app: '/#app',
+  contact: '/contact'
 };
 
 export function Footer({ footer }) {
@@ -18,17 +19,19 @@ export function Footer({ footer }) {
       <div className="container">
         <div className="footer__grid">
           <div>
-            <a className="logo" href="#home" aria-label="KOROL Home">
+            <Link className="logo" href="/" aria-label="KOROL Home">
               <KorolLogo height={38} />
-            </a>
+            </Link>
             <p className="footer__desc">{footer.brand.tagline}</p>
-            <div className="socials">
-              {footer.brand.socials.map((s) => (
-                <a key={s.label} href={s.url || '#'} aria-label={s.label}>
-                  {s.label}
-                </a>
-              ))}
-            </div>
+            {footer.brand.socials?.length > 0 && (
+              <div className="socials">
+                {footer.brand.socials.map((s) => (
+                  <a key={s.label} href={s.url || '#'} aria-label={s.label}>
+                    {s.label}
+                  </a>
+                ))}
+              </div>
+            )}
           </div>
 
           <div>
@@ -36,7 +39,7 @@ export function Footer({ footer }) {
             <ul>
               {footer.explore.links.map((item) => (
                 <li key={item.label}>
-                  <a href={NAV_MAP[item.nav] || '#home'}>{item.label}</a>
+                  <Link href={NAV_MAP[item.nav] || '/'}>{item.label}</Link>
                 </li>
               ))}
             </ul>
@@ -47,7 +50,7 @@ export function Footer({ footer }) {
             <ul>
               {footer.company.links.map((item) => (
                 <li key={item.label}>
-                  <a href={NAV_MAP[item.nav] || '#home'}>{item.label}</a>
+                  <Link href={NAV_MAP[item.nav] || '/'}>{item.label}</Link>
                 </li>
               ))}
             </ul>
@@ -58,7 +61,7 @@ export function Footer({ footer }) {
             <ul>
               {footer.contact.links.map((item) => (
                 <li key={item.label}>
-                  <a href={NAV_MAP[item.nav] || '#contact'}>{item.label}</a>
+                  <Link href={NAV_MAP[item.nav] || '/contact'}>{item.label}</Link>
                 </li>
               ))}
             </ul>

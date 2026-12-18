@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 
 function AnimatedPower({ powerText }) {
   const target = parseInt(powerText, 10);
@@ -74,7 +75,7 @@ export function ChargingSection({ stations, charging, process, technology }) {
           })}
         </div>
 
-        <div className="section-head reveal" style={{ marginTop: '88px', marginBottom: '28px' }}>
+        <div id="solutions" className="section-head reveal" style={{ marginTop: '88px', marginBottom: '28px' }}>
           <div>
             <span className="eyebrow">{charging.eyebrow}</span>
             <h2>{charging.title}</h2>
@@ -90,16 +91,16 @@ export function ChargingSection({ stations, charging, process, technology }) {
                 <h3>{c.title}</h3>
                 <p>{c.text}</p>
                 {c.linkLabel && (
-                  <a className="text-link" href="#contact">
+                  <Link className="text-link" href="/contact">
                     {c.linkLabel}
-                  </a>
+                  </Link>
                 )}
               </article>
             );
           })}
         </div>
 
-        <div className="section-head reveal" style={{ marginTop: '88px', marginBottom: '28px' }}>
+        <div id="solutions" className="section-head reveal" style={{ marginTop: '88px', marginBottom: '28px' }}>
           <div>
             <span className="eyebrow">{process.eyebrow}</span>
             <h2>{process.title}</h2>
@@ -118,7 +119,7 @@ export function ChargingSection({ stations, charging, process, technology }) {
           ))}
         </div>
 
-        <div className="section-head reveal" style={{ marginTop: '88px', marginBottom: '28px' }}>
+        <div id="solutions" className="section-head reveal" style={{ marginTop: '88px', marginBottom: '28px' }}>
           <div>
             <span className="eyebrow">{technology.eyebrow}</span>
             <h2>{technology.title}</h2>

@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Link from 'next/link';
 
 export function HeroScroll({ hero }) {
   const [cueHidden, setCueHidden] = useState(false);
@@ -30,19 +31,19 @@ export function HeroScroll({ hero }) {
               </p>
             )}
             <div className="hero__actions" data-enter="3">
-              <a className="btn btn--lg" href="#charging">
+              <Link className="btn btn--lg" href="/charging">
                 {hero.button1Label}
-              </a>
-              <a className="btn btn--lg btn--outline" href="#vehicles">
+              </Link>
+              <Link className="btn btn--lg btn--outline" href="/charging#solutions">
                 {hero.button2Label}
-              </a>
+              </Link>
             </div>
           </div>
         </div>
 
         <div className={`hero-scroll-cue${cueHidden ? ' is-hidden' : ''}`} aria-hidden="true">
           <div className="hero-scroll-cue__dot" />
-          <span>Scroll to charge</span>
+          <span>Scroll</span>
         </div>
       </div>
     </section>

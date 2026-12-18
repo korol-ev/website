@@ -9,11 +9,11 @@ const dmSans = DM_Sans({
 });
 
 export const metadata = {
-  title: 'KOROL — Electric Mobility & Charging',
+  title: 'KOROL | EV Charging Network in India',
   description:
-    'KOROL builds connected electric mobility and charging infrastructure for a cleaner, simpler future.',
+    'Charge your two-wheeler, three-wheeler or electric car with a smarter, simpler charging experience. Built for everyday rides and journeys beyond the city.',
   openGraph: {
-    title: 'KOROL — Electric Mobility & Charging',
+    title: 'KOROL | EV Charging Network in India',
     description:
       'Charge your two-wheeler, three-wheeler or electric car with a smarter, simpler charging experience. Built for everyday rides and journeys beyond the city.',
     type: 'website'

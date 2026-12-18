@@ -6,10 +6,10 @@ import { useState } from 'react';
 const WHATSAPP_NUMBER = '';
 
 const QUICK_TOPICS = [
-  'Install a KOROL EV Charger',
-  'Fleet & B2B Partnership',
-  '240 kW DC Fast Charging Info',
-  'Technical Support'
+  'Find a charger',
+  'Charging solutions',
+  'Become a partner',
+  'Korol app'
 ];
 
 export function WhatsAppWidget() {

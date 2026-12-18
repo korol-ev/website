@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 export function BusinessSection({ business, testimonials }) {
   return (
     <section className="section section--band" id="business">
@@ -8,9 +10,9 @@ export function BusinessSection({ business, testimonials }) {
             <h2>{business.title}</h2>
             <p className="sub">{business.subtitle}</p>
           </div>
-          <a className="btn" href="#contact">
-            Discuss Your Site →
-          </a>
+          <Link className="btn" href="/contact">
+            Become a partner
+          </Link>
         </div>
 
         <div className="benefit-columns">
@@ -32,8 +34,8 @@ export function BusinessSection({ business, testimonials }) {
           </div>
         </div>
         <div className="pull-quotes">
-          {testimonials.items.map((t) => (
-            <blockquote className="pull-quote reveal" key={t.name}>
+          {testimonials.items.map((t, idx) => (
+            <blockquote className="pull-quote reveal" key={`${t.name}-${idx}`}>
               <span className="pull-quote__mark" aria-hidden="true">“</span>
               <p>{t.quote}</p>
               <div className="quote__who">

@@ -8,7 +8,6 @@ import { useScrollReveal } from '../hooks/useScrollReveal';
 import { Navbar } from './Navbar';
 import { FullPageFrameStage } from './FullPageFrameStage';
 import { HeroScroll } from './HeroScroll';
-import { ScrollInterlude } from './ScrollInterlude';
 import { StatsAndPartners } from './StatsAndPartners';
 import { VehiclesSection } from './VehiclesSection';
 import { ChargingSection } from './ChargingSection';
@@ -90,37 +89,11 @@ export function KorolHomeClient({ initialContent }) {
           stats={content.home.stats}
           partners={content.home.partners}
           features={content.home.features}
-          interlude={
-            <ScrollInterlude
-              align="left"
-              eyebrow="01 / Holster Release"
-              title="Tap the tower. Unlock the cyan dock."
-              text="The backlit touchscreen and NFC reader authorize your session in under a second, freeing the liquid-cooled gun from its glowing holster."
-              tag="Touchscreen + NFC"
-            />
-          }
-        />
-
-        <ScrollInterlude
-          align="right"
-          eyebrow="02 / Effortless Reach"
-          title="Built for SUVs, sedans & commercial fleets."
-          text="A balanced, flexible cable sweeps cleanly across the covered bay to reach rear, side, or front-quarter ports with zero strain."
-          tag="400V / 800V Ready"
-          compact
         />
 
         <VehiclesSection
           vehicles={content.vehicles.hero}
-          buttonLabel={content.home.vehicles?.buttonLabel || 'Partner with us →'}
-        />
-
-        <ScrollInterlude
-          align="left"
-          eyebrow="03 / Cyan Port Handshake"
-          title="Precision lock. Instant thermal check."
-          text="As the CCS2 connector seats into the SUV port, the cyan halo illuminates to confirm grounding, thermal balance, and peak kW negotiation."
-          tag="CCS2 Smart Lock"
+          buttonLabel={content.home.vehicles?.buttonLabel || 'Become a partner'}
         />
 
         <ChargingSection
@@ -130,30 +103,12 @@ export function KorolHomeClient({ initialContent }) {
           technology={content.home.technology}
         />
 
-        <ScrollInterlude
-          align="right"
-          eyebrow="04 / Live Cable Pulse"
-          title="Watch 240 kW flow straight to the pack."
-          text="High-amperage energy streams smoothly down the liquid-cooled cable while intelligent telemetry safeguards every cell."
-          tag="Active Power Flow"
-          compact
-        />
-
         <BusinessSection
           business={content.business.hero}
           testimonials={content.home.testimonials}
         />
 
         <AboutSection about={content.about} cta={content.home.cta} />
-
-        <ScrollInterlude
-          align="center"
-          eyebrow="05 / Sunset Canopy Hub"
-          title="Tower, canopy, SUV & app — in sync."
-          text="Track live kW speed, cyan port status, and digital receipts from your phone while your vehicle charges under the sheltered bay."
-          tag="KOROL Connect"
-          compact
-        />
 
         <AppShowcase app={content.home.app} />
 

@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 export function AboutSection({ about, cta }) {
   return (
     <>
@@ -29,12 +31,12 @@ export function AboutSection({ about, cta }) {
           <h2>{about.mission.title}</h2>
           <p>{about.mission.text}</p>
           <div className="btn-group">
-            <a className="btn btn--lg" href="#contact">
+            <Link className="btn btn--lg" href="/contact">
               {cta.button1Label}
-            </a>
-            <a className="btn btn--lg btn--outline" href="#vehicles">
+            </Link>
+            <Link className="btn btn--lg btn--outline" href="/charging">
               {cta.button2Label}
-            </a>
+            </Link>
           </div>
         </div>
       </section>

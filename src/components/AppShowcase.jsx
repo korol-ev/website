@@ -1,10 +1,4 @@
-'use client';
-
-import { useState } from 'react';
-
 export function AppShowcase({ app }) {
-  const [sessionActive, setSessionActive] = useState(false);
-
   return (
     <section className="section section--band" id="app">
       <div className="container app-grid">
@@ -18,14 +12,14 @@ export function AppShowcase({ app }) {
           </div>
           <div className="phone__station">{app.phoneStation}</div>
           <div className="phone__station-type">
-            {sessionActive ? '184 kW Live · Cyan Port Locked · 78% SoC' : app.phoneStationType}
+            {app.phoneStationType}
           </div>
           <button
             type="button"
-            className={`phone__btn${sessionActive ? ' is-active' : ''}`}
-            onClick={() => setSessionActive((prev) => !prev)}
+            className="phone__btn"
+            disabled
           >
-            {sessionActive ? 'End live charge demo' : app.phoneButton}
+            {app.phoneButton}
           </button>
         </div>
 

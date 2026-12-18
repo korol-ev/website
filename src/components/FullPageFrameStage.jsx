@@ -207,7 +207,7 @@ export function FullPageFrameStage({ storySelector = '#korol-story' }) {
             trigger: storyEl,
             start: 'top top',
             end: 'bottom bottom',
-            scrub: true,
+            scrub: 0.6,
             invalidateOnRefresh: true,
             onUpdate: () => {
               currentFrame = state.frame;

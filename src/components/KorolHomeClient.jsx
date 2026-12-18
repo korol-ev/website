@@ -38,10 +38,10 @@ export function KorolHomeClient({ initialContent }) {
     gsap.registerPlugin(ScrollTrigger);
 
     const lenis = new Lenis({
-      lerp: 0.085,
+      lerp: 0.07,
       smoothWheel: true,
-      wheelMultiplier: 0.95,
-      touchMultiplier: 1.2,
+      wheelMultiplier: 0.9,
+      touchMultiplier: 1.15,
       anchors: true
     });
 

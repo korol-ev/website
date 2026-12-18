@@ -1,21 +1,28 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { KorolLogo } from './KorolLogo';
 
 const NAV_ITEMS = [
-  { id: 'home', label: 'Home' },
-  { id: 'vehicles', label: 'Our EVs' },
-  { id: 'charging', label: 'Charging' },
-  { id: 'business', label: 'Business' },
-  { id: 'about', label: 'About Us' },
-  { id: 'contact', label: 'Contact' }
+  { href: '/', label: 'Home' },
+  { href: '/vehicles', label: 'Our EVs' },
+  { href: '/charging', label: 'Charging' },
+  { href: '/business', label: 'Business' },
+  { href: '/about', label: 'About Us' },
+  { href: '/contact', label: 'Contact' }
 ];
 
-export function Navbar({ activeSection }) {
+export function Navbar() {
+  const pathname = usePathname() || '/';
   const [isScrolled, setIsScrolled] = useState(false);
   const [progress, setProgress] = useState(0);
   const [drawerOpen, setDrawerOpen] = useState(false);
+
+  useEffect(() => {
+    setDrawerOpen(false);
+  }, [pathname]);
 
   useEffect(() => {
     function onScroll() {
@@ -34,19 +41,22 @@ export function Navbar({ activeSection }) {
     <>
       <header className={`nav${isScrolled ? ' is-scrolled' : ''}`} id="siteNav">
         <div className="nav__inner">
-          <a className="logo" href="#home" aria-label="KOROL Home">
+          <Link className="logo" href="/" aria-label="KOROL Home">
             <KorolLogo height={34} />
-          </a>
+          </Link>
           <nav className="nav__links" aria-label="Primary Navigation">
-            {NAV_ITEMS.map((item) => (
-              <a
-                key={item.id}
-                className={`nav__link${activeSection === item.id ? ' is-active' : ''}`}
-                href={`#${item.id}`}
-              >
-                {item.label}
-              </a>
-            ))}
+            {NAV_ITEMS.map((item) => {
+              const isActive = item.href === '/' ? pathname === '/' : pathname.startsWith(item.href);
+              return (
+                <Link
+                  key={item.href}
+                  className={`nav__link${isActive ? ' is-active' : ''}`}
+                  href={item.href}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
           </nav>
           <button
             className="menu-btn"
@@ -67,16 +77,19 @@ export function Navbar({ activeSection }) {
       </header>
 
       <div className={`drawer${drawerOpen ? ' is-open' : ''}`} id="navDrawer" aria-label="Mobile Navigation">
-        {NAV_ITEMS.map((item) => (
-          <a
-            key={item.id}
-            className={`nav__link${activeSection === item.id ? ' is-active' : ''}`}
-            href={`#${item.id}`}
-            onClick={() => setDrawerOpen(false)}
-          >
-            {item.label}
-          </a>
-        ))}
+        {NAV_ITEMS.map((item) => {
+          const isActive = item.href === '/' ? pathname === '/' : pathname.startsWith(item.href);
+          return (
+            <Link
+              key={item.href}
+              className={`nav__link${isActive ? ' is-active' : ''}`}
+              href={item.href}
+              onClick={() => setDrawerOpen(false)}
+            >
+              {item.label}
+            </Link>
+          );
+        })}
       </div>
     </>
   );

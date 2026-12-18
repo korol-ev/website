@@ -1,45 +1,68 @@
 export function StatsAndPartners({ stats, partners, features, interlude }) {
   const baseItems = partners?.items || [];
-  let seq = [...baseItems];
-  while (seq.length > 0 && seq.length < 6) {
-    seq = seq.concat(baseItems);
-  }
-  const marqueeLoop = seq.concat(seq);
+  const totalSlots = Math.max(12, baseItems.length);
+  const wheelItems = Array.from({ length: totalSlots }, (_, idx) => {
+    if (idx < baseItems.length) {
+      return baseItems[idx];
+    }
+    return { name: 'Your logo', logoUrl: '', isPlaceholder: true };
+  });
 
   return (
     <>
-      <section className="stats-bar" aria-label="Network Highlights">
-        <div className="container stats-bar__grid">
-          {stats.map((s) => (
-            <div className="stat" key={s.value}>
-              <strong>{s.value}</strong>
-              <span>{s.label}</span>
-            </div>
-          ))}
-        </div>
-      </section>
+      <section className="stats-partners" aria-label="Network Highlights and Trusted Partners">
+        <div className="container stats-partners__grid">
+          <div className="stats-bar__grid" aria-label="Network Highlights">
+            {stats.map((s, idx) => (
+              <div className="stat" key={s.value}>
+                <div className="stat__top">
+                  <span className="stat__idx">0{idx + 1}</span>
+                  <span className="stat__dot" aria-hidden="true" />
+                </div>
+                <strong>{s.value}</strong>
+                <span className="stat__label">{s.label}</span>
+              </div>
+            ))}
+          </div>
 
-      {marqueeLoop.length > 0 && (
-        <section className="partners-strip" aria-label="Trusted Partners">
-          <div className="container">
-            <div className="section-head">
-              <div style={{ textAlign: 'center', margin: '0 auto' }}>
-                <span className="eyebrow">{partners.eyebrow}</span>
-                <h2>{partners.title}</h2>
+          {wheelItems.length > 0 && (
+            <div className="partners-wheel-wrap" aria-label="Trusted Partners">
+              <div className="partners-wheel">
+                <div className="partners-wheel__glow" aria-hidden="true" />
+                <div className="partners-wheel__heading">
+                  {partners.eyebrow && <span className="eyebrow">{partners.eyebrow}</span>}
+                  <h2>
+                    {partners.title}{' '}
+                    <span className="partners-wheel__heart" aria-hidden="true">♥</span>
+                  </h2>
+                </div>
+
+                <div className="partners-wheel__ring">
+                  {wheelItems.map((p, idx) => {
+                    const angle = (360 / wheelItems.length) * idx;
+                    return (
+                      <div
+                        className={`partners-wheel__card${p.isPlaceholder ? ' is-placeholder' : ''}`}
+                        key={`${p.name}-${idx}`}
+                        style={{ '--orbit-angle': `${angle}deg` }}
+                      >
+                        {p.logoUrl ? (
+                          <div className="partners-wheel__brand">
+                            <img src={p.logoUrl} alt={p.name} width={24} height={24} />
+                            <span>{p.name}</span>
+                          </div>
+                        ) : (
+                          <span className="partners-wheel__placeholder">{p.name}</span>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
               </div>
             </div>
-          </div>
-          <div className="partners-marquee">
-            <div className="partners-marquee__track">
-              {marqueeLoop.map((p, idx) => (
-                <span className="partner-logo__name" key={`${p.name}-${idx}`}>
-                  {p.name}
-                </span>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
+          )}
+        </div>
+      </section>
 
       {interlude}
 

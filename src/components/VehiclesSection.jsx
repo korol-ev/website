@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 function VehicleIcon({ index }) {
   const variant = index % 6;
   if (variant === 0) {
@@ -69,9 +71,9 @@ export function VehiclesSection({ vehicles, buttonLabel }) {
             <h2>{vehicles.title}</h2>
             <p className="sub">{vehicles.subtitle}</p>
           </div>
-          <a className="btn btn--outline" href="#contact">
+          <Link className="btn btn--outline" href="/contact">
             {buttonLabel}
-          </a>
+          </Link>
         </div>
 
         <div className="roster">

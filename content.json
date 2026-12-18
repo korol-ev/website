@@ -1,427 +1,396 @@
 {
   "site": {
     "brandName": "KOROL",
-    "brandTagline": "Connected EV fast charging — smart dual-port towers, covered hubs, and live telemetry.",
+    "brandTagline": "Reign every road.",
     "logoUrl": ""
   },
   "home": {
     "hero": {
-      "eyebrow": "KOROL Dual-Port DC Network",
-      "title": "Tap. Plug. Charge at 240 kW.",
-      "subtitle": "Dual-port liquid-cooled fast chargers with live touchscreen telemetry, NFC tap-to-start, and illuminated port handshake under weather-shielded canopies.",
+      "eyebrow": "The Korol charging network",
+      "title": "Powering a cleaner tomorrow.",
+      "subtitle": "Charge your two-wheeler, three-wheeler or electric car with a smarter, simpler charging experience. Built for everyday rides and journeys beyond the city.",
       "bgImage": "assets/images/1791874902877-final_image.png",
-      "button1Label": "Explore Charging Hub →",
-      "button2Label": "Supported EVs"
+      "button1Label": "Find a charger →",
+      "button2Label": "Charging solutions"
     },
     "stats": [
       {
-        "value": "240 kW Max",
-        "label": "Dual-port CCS2 fast tower"
+        "value": "250+",
+        "label": "chargers onboarded"
       },
       {
-        "value": "BIS & CMVR",
-        "label": "Certified Made-for-India hardware"
+        "value": "12",
+        "label": "cities across India"
       },
       {
-        "value": "OCPP 2.0.1",
-        "label": "Open CMS & OCPI roaming ready"
+        "value": "99%",
+        "label": "charger uptime"
       },
       {
-        "value": "99.4% Uptime",
-        "label": "Liquid-cooled 24/7 telemetry"
+        "value": "24",
+        "label": "hours open, every day"
       }
     ],
     "partners": {
-      "eyebrow": "Trusted By",
-      "title": "Powering Industry Leaders",
+      "eyebrow": "",
+      "title": "Trusted by leading EV names",
       "items": [
         {
-          "name": "Nexus Learn",
-          "logoUrl": "",
-          "url": ""
-        },
-        {
-          "name": "Buy Brands",
-          "logoUrl": "",
-          "url": ""
-        },
-        {
-          "name": "PBC",
-          "logoUrl": "",
-          "url": ""
-        },
-        {
-          "name": "Thazham VR",
-          "logoUrl": "",
-          "url": ""
-        },
-        {
-          "name": "Yavilo Robotics",
-          "logoUrl": "",
-          "url": ""
-        },
-        {
-          "name": "Trevoli",
-          "logoUrl": "",
+          "name": "Nexus",
+          "logoUrl": "/assets/images/partners/nexus.svg",
           "url": ""
         }
       ]
     },
     "features": {
-      "eyebrow": "Inside the Station",
-      "title": "Built around every detail you see on screen.",
-      "subtitle": "From the backlit touchscreen and glowing cyan holsters to the sheltered sunset canopy — engineered for friction-free sessions.",
+      "eyebrow": "Why Korol",
+      "title": "A better charging experience.",
+      "subtitle": "Everything we build is designed around real journeys, from the daily commute to the road trip.",
       "items": [
         {
           "icon": "",
-          "title": "Interactive touchscreen UI",
-          "text": "Glanceable charge progress, live kilowatt output, and connector readiness right on the tower face.",
+          "title": "Fast charging",
+          "text": "DC fast charging at key locations, AC charging where vehicles park longer.",
           "imageUrl": ""
         },
         {
           "icon": "",
-          "title": "NFC tap-to-charge",
-          "text": "Tap your card, phone, or KOROL pass on the illuminated side reader to unlock the holster instantly.",
+          "title": "One network",
+          "text": "Consistent experience across every KOROL charger, city or highway.",
           "imageUrl": ""
         },
         {
           "icon": "",
-          "title": "Dual illuminated holsters",
-          "text": "Twin CCS2 ports with cyan LED rings guide you straight to the active gun, day or dusk.",
+          "title": "App connected",
+          "text": "Find stations, plan routes and pay digitally from a single app.",
           "imageUrl": ""
         },
         {
           "icon": "",
-          "title": "Covered canopy bays",
-          "text": "Overhead recessed lighting and weather protection keep drivers, cables, and charge ports comfortable.",
+          "title": "Vehicle-first",
+          "text": "Clear compatibility info before every session, no surprises.",
           "imageUrl": ""
         }
       ]
     },
     "chargingStations": {
-      "eyebrow": "Canopy Hardware",
-      "title": "Four power levels. One signature tower.",
-      "subtitle": "Whether deployed beneath a highway sunset canopy or inside an urban parking deck, every KOROL unit delivers clean, predictable speed.",
+      "eyebrow": "Discover our chargers",
+      "title": "Discover our chargers",
+      "subtitle": "Smarter charging built for modern mobility, from city parking lots to highway corridors.",
       "items": [
         {
           "power": "240 kW",
-          "title": "Ultra-Fast Dual DC",
-          "desc": "Liquid-cooled dual-gun tower powering 800V SUVs and highway corridors in minutes.",
+          "title": "Ultra-Fast DC",
+          "desc": "Highway corridor charging for rapid long-distance journeys.",
           "imageUrl": "assets/images/1792569566392-k1.png"
         },
         {
           "power": "180 kW",
-          "title": "Fast Urban DC",
-          "desc": "High-turnover dual-bay fast charging built for retail plazas and city hubs.",
+          "title": "Fast DC",
+          "desc": "Public fast charging for high-turnover city locations.",
           "imageUrl": "assets/images/1792569601109-k3.png"
         },
         {
           "power": "120 kW",
-          "title": "Fleet & Commuter DC",
-          "desc": "Balanced rapid top-ups for daily electric crossovers, taxis, and delivery vans.",
+          "title": "Standard DC",
+          "desc": "Everyday fast top-ups for urban commuters and fleets.",
           "imageUrl": "assets/images/1792569639369-k2.png"
         },
         {
           "power": "60 kW",
-          "title": "Destination AC / DC",
-          "desc": "Compact pedestal for workplaces, hotels, and extended parking stays.",
+          "title": "Destination AC",
+          "desc": "Workplace and retail charging for longer parking periods.",
           "imageUrl": "assets/images/1792569654450-k5.png"
         }
       ]
     },
     "charging": {
-      "eyebrow": "Energy Delivery",
-      "title": "From holster unlock to live cable pulse.",
-      "subtitle": "Adaptive power electronics match your vehicle's battery curve from the first millisecond of handshake.",
-      "items": [
-        {
-          "icon": "",
-          "title": "Dual-port DC fast towers",
-          "text": "Dynamic power sharing feeds up to 240 kW to a single SUV or splits output cleanly across two adjacent bays without tripping site breakers.",
-          "linkLabel": "Deploy a DC bay →"
-        },
-        {
-          "icon": "",
-          "title": "Smart destination AC",
-          "text": "Sleek networked pedestals for offices, apartments, and fleet depots where vehicles dwell longer between shifts.",
-          "linkLabel": "Explore site options →"
-        }
-      ]
-    },
-    "app": {
-      "eyebrow": "KOROL Connect App",
-      "title": "Mirror the tower screen in your hand.",
-      "subtitle": "Watch the exact kilowatt flow, lock status, and estimated departure time from anywhere while your EV tops up under the canopy.",
-      "phoneEyebrow": "Live Bay Telemetry",
-      "phoneTitle": "Bay 02 · SUV Connected",
-      "phoneDesc": "240 kW Dual-Port DC · Cyan Lock Verified",
-      "phoneStation": "KOROL Sunset Canopy Hub",
-      "phoneStationType": "Holster B active · Ready for power",
-      "phoneButton": "Start live charge demo",
-      "benefits": [
-        {
-          "title": "Live bay availability",
-          "text": "See open cyan holsters and real-time kW capacity before arriving."
-        },
-        {
-          "title": "Tap or remote start",
-          "text": "Unlock the connector with NFC at the tower or a single swipe in the app."
-        },
-        {
-          "title": "Real-time cable telemetry",
-          "text": "Monitor battery % curve, cable temperature, and delivered kWh live."
-        },
-        {
-          "title": "Seamless auto-billing",
-          "text": "Instant digital receipts and unified fleet invoicing on session completion."
-        }
-      ]
-    },
-    "technology": {
-      "eyebrow": "Engineering Inside",
-      "title": "Precision hardware behind the glow.",
-      "items": [
-        {
-          "eyebrow": "01 / Cyan Telemetry",
-          "title": "Port & holster status rings",
-          "text": "High-visibility cyan LED halos confirm standby, secure gun seating, and active high-voltage handshake at a glance."
-        },
-        {
-          "eyebrow": "02 / Thermal Cable",
-          "title": "Liquid-cooled energy line",
-          "text": "Lightweight, flexible cabling carries sustained 240 kW current smoothly across the bay without heavy operator strain."
-        },
-        {
-          "eyebrow": "03 / Canopy Microgrid",
-          "title": "Dusk-to-dawn shelter",
-          "text": "Architectural steel canopies combine recessed bay illumination with optional solar and battery-buffered peak shaving."
-        }
-      ]
-    },
-    "testimonials": {
-      "eyebrow": "Field Reports",
-      "title": "Trusted by drivers & site operators.",
-      "items": [
-        {
-          "quote": "Pulling under the lit canopy at dusk and tapping straight onto the tower screen takes ten seconds. The cable reaches our SUVs effortlessly.",
-          "initials": "MR",
-          "name": "M. Reyes",
-          "role": "EV Fleet Director",
-          "avatarUrl": ""
-        },
-        {
-          "quote": "Seeing the cyan port ring lock in and tracking the kW curve on my phone while grabbing coffee makes highway fast charging stress-free.",
-          "initials": "AK",
-          "name": "A. Kaur",
-          "role": "Electric SUV Owner",
-          "avatarUrl": ""
-        },
-        {
-          "quote": "KOROL handled the canopy structural layout, 240 kW tower installation, and cloud telemetry commissioning end to end.",
-          "initials": "JT",
-          "name": "J. Thompson",
-          "role": "Commercial Hub Manager",
-          "avatarUrl": ""
-        }
-      ]
-    },
-    "cta": {
-      "eyebrow": "Deploy KOROL Hardware",
-      "title": "Bring this canopy hub to your location.",
-      "subtitle": "Operating a commercial parking lot, highway plaza, or EV fleet depot? Let's scope your dual-port DC installation.",
-      "button1Label": "Request Site Survey →",
-      "button2Label": "See Supported EVs",
-      "bgImage": ""
-    },
-    "vehicles": {
-      "eyebrow": "Supported EVs",
-      "title": "Built for every electric vehicle on the road.",
-      "subtitle": "From 800V family SUVs like the one charging in the bay to commercial fleets and city commuters.",
-      "buttonLabel": "Partner with us →",
-      "items": []
-    }
-  },
-  "vehicles": {
-    "hero": {
-      "eyebrow": "Supported Vehicles",
-      "title": "Ready for SUVs, sedans & fleets.",
-      "subtitle": "Every KOROL dual-port tower automatically negotiates voltage and amperage to match the vehicle plugged into the bay.",
-      "items": [
-        {
-          "name": "Electric SUVs & Crossovers",
-          "desc": "Full 400V and 800V architecture support — rapid 10% to 80% highway top-ups under our sheltered bays.",
-          "tag": "Up to 240 kW",
-          "symbol": "",
-          "imageUrl": ""
-        },
-        {
-          "name": "City Sedans & Hatchbacks",
-          "desc": "Intelligent charge-curve matching protects battery health during quick mid-day urban sessions.",
-          "tag": "CCS2 Smart Lock",
-          "symbol": "",
-          "imageUrl": ""
-        },
-        {
-          "name": "Ride-Hailing & Taxi Fleets",
-          "desc": "Dual-gun towers minimize dwell time with instant NFC fleet pass authentication and split billing.",
-          "tag": "Fleet Priority",
-          "symbol": "",
-          "imageUrl": ""
-        },
-        {
-          "name": "Last-Mile Cargo Vans",
-          "desc": "Flexible long-reach cables comfortably serve side, rear, and front-mounted commercial ports.",
-          "tag": "Depot Ready",
-          "symbol": "",
-          "imageUrl": ""
-        },
-        {
-          "name": "Executive Tourers",
-          "desc": "Quiet, cleanly lit dusk-to-dawn canopy stops built for seamless intercity corridor travel.",
-          "tag": "Highway Corridor",
-          "symbol": "",
-          "imageUrl": ""
-        },
-        {
-          "name": "Urban Two & Three-Wheelers",
-          "desc": "Companion AC & compact DC adapters keep light electric mobility connected on the same hub.",
-          "tag": "Multi-Mode Hub",
-          "symbol": "",
-          "imageUrl": ""
-        }
-      ]
-    },
-    "cta": {
-      "eyebrow": "Partner with us",
-      "title": "Bring KOROL hubs to your region.",
-      "subtitle": "We partner with commercial property owners, fleet depots, and regional operators to deploy dual-port EV charging canopies."
-    }
-  },
-  "charging": {
-    "hero": {
-      "eyebrow": "Charging Solutions",
+      "eyebrow": "Charging solutions",
       "title": "Charging built for real life.",
       "subtitle": "AC for where vehicles park, DC fast for high-turnover locations.",
       "items": [
         {
           "icon": "",
-          "title": "Dual-port DC fast towers",
-          "text": "Dynamic power sharing feeds up to 240 kW to a single SUV or splits output cleanly across two adjacent bays.",
-          "linkLabel": "Deploy a DC bay →"
+          "title": "AC charging",
+          "text": "For homes, offices and longer parking periods. Final power levels depend on the selected charger and site capacity.",
+          "linkLabel": "Discuss a site →"
         },
         {
           "icon": "",
-          "title": "Smart destination AC",
-          "text": "Sleek networked pedestals for offices, apartments, and fleet depots where vehicles dwell longer.",
-          "linkLabel": "Explore site options →"
+          "title": "DC fast charging",
+          "text": "For high-turnover public sites and suitable fleets. Vehicle compatibility and charge speed vary by model and conditions.",
+          "linkLabel": "Explore partnership →"
         }
       ]
     },
-    "process": {
-      "eyebrow": "From Blueprint to Live Bay",
-      "title": "How your canopy hub goes live.",
+    "app": {
+      "eyebrow": "Coming soon",
+      "title": "Charge with the Korol app",
+      "subtitle": "Live availability, smart routing and simple payments in one place. The Korol app is launching soon.",
+      "phoneEyebrow": "Stations near you",
+      "phoneTitle": "KOROL",
+      "phoneDesc": "Korol Central · 60 kW · Free",
+      "phoneStation": "Korol Mall · 30 kW · Free",
+      "phoneStationType": "Korol Highway · 120 kW · Busy",
+      "phoneButton": "Coming soon",
+      "benefits": [
+        {
+          "title": "Download and sign up",
+          "text": "Quick onboarding in minutes."
+        },
+        {
+          "title": "Find a charger near you",
+          "text": "Search, filter and navigate with ease."
+        },
+        {
+          "title": "Plug, play and go",
+          "text": "Scan the QR code, start charging and pay by UPI or wallet."
+        }
+      ]
+    },
+    "technology": {
+      "eyebrow": "Our impact in every charge",
+      "title": "Accessible charging makes cities greener and better connected.",
       "items": [
         {
-          "eyebrow": "01 / Survey",
-          "title": "Power & canopy layout",
-          "text": "We evaluate grid capacity, bay turning radii, and canopy placement for smooth drive-in cable reach."
+          "eyebrow": "01 / Environment",
+          "title": "Environmental impact",
+          "text": "Fewer emissions as more people switch to EVs. Stations can run on solar and other clean energy. Quieter streets in busy cities."
         },
         {
-          "eyebrow": "02 / Build",
-          "title": "Tower & steel install",
-          "text": "Certified civil works, matte-black dual-port tower mounting, overhead lighting, and underground conduit."
+          "eyebrow": "02 / Community",
+          "title": "Social impact",
+          "text": "More chargers mean less range anxiety and more EV owners. Local jobs in installation, operations and maintenance. Stations bring footfall to nearby shops and services."
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "What our users say",
+      "title": "What our users say",
+      "items": [
+        {
+          "quote": "Sample review: the app shows which chargers are free, and charging starts right away.",
+          "initials": "C",
+          "name": "Customer name",
+          "role": "City",
+          "avatarUrl": ""
         },
         {
-          "eyebrow": "03 / Commission",
-          "title": "Handshake & live telemetry",
-          "text": "Full load testing with real EVs, touchscreen & NFC activation, and 24/7 cloud diagnostics handover."
+          "quote": "Sample review: payments are quick and the station was easy to find.",
+          "initials": "C",
+          "name": "Customer name",
+          "role": "City",
+          "avatarUrl": ""
+        },
+        {
+          "quote": "Sample review: reliable chargers on my daily route, no waiting around.",
+          "initials": "C",
+          "name": "Customer name",
+          "role": "City",
+          "avatarUrl": ""
+        },
+        {
+          "quote": "Sample review: the franchise team handled the site survey and installation for us.",
+          "initials": "P",
+          "name": "Partner name",
+          "role": "City",
+          "avatarUrl": ""
         }
       ]
     },
     "cta": {
-      "title": "Let's discuss your charging site.",
-      "subtitle": "Send us a few details and we'll scope a pilot."
+      "eyebrow": "Business partnerships",
+      "title": "Ready to power your next mile with Korol?",
+      "subtitle": "Tell us about your location. Our franchise team will call you within two working days.",
+      "button1Label": "Become a partner",
+      "button2Label": "Charging solutions",
+      "bgImage": ""
+    },
+    "vehicles": {
+      "eyebrow": "Our EVs",
+      "title": "The full KOROL lineup.",
+      "subtitle": "Concept vehicles spanning everyday city rides, commuting and longer journeys.",
+      "buttonLabel": "Become a partner",
+      "items": []
+    }
+  },
+  "vehicles": {
+    "hero": {
+      "eyebrow": "Our EVs",
+      "title": "The full KOROL lineup.",
+      "subtitle": "Concept vehicles spanning everyday city rides, commuting and longer journeys.",
+      "items": [
+        {
+          "name": "Danaus",
+          "desc": "Electric bike concept for agile everyday mobility.",
+          "tag": "Concept model",
+          "symbol": "",
+          "imageUrl": ""
+        },
+        {
+          "name": "Apis",
+          "desc": "Electric scooter concept designed for city trips.",
+          "tag": "Concept model",
+          "symbol": "",
+          "imageUrl": ""
+        },
+        {
+          "name": "APIS X",
+          "desc": "Flagship leaning tri-wheel platform with connected features.",
+          "tag": "Flagship concept",
+          "symbol": "",
+          "imageUrl": ""
+        },
+        {
+          "name": "Ant 440",
+          "desc": "Electric scooter concept for practical daily travel.",
+          "tag": "Concept model",
+          "symbol": "",
+          "imageUrl": ""
+        },
+        {
+          "name": "Youth",
+          "desc": "A compact electric mobility concept for urban lifestyles.",
+          "tag": "Concept model",
+          "symbol": "",
+          "imageUrl": ""
+        },
+        {
+          "name": "Icarus",
+          "desc": "Electric motorcycle concept with a bold road presence.",
+          "tag": "Concept model",
+          "symbol": "",
+          "imageUrl": ""
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Business partnerships",
+      "title": "Partner with KOROL.",
+      "subtitle": "We're building a network of sites, fleets and operators across the region."
+    }
+  },
+  "charging": {
+    "hero": {
+      "eyebrow": "Charging solutions",
+      "title": "Charging built for real life.",
+      "subtitle": "AC for where vehicles park, DC fast for high-turnover locations.",
+      "items": [
+        {
+          "icon": "",
+          "title": "AC charging",
+          "text": "For homes, offices and longer parking periods. Final power levels depend on the selected charger and site capacity.",
+          "linkLabel": "Discuss a site →"
+        },
+        {
+          "icon": "",
+          "title": "DC fast charging",
+          "text": "For high-turnover public sites and suitable fleets. Vehicle compatibility and charge speed vary by model and conditions.",
+          "linkLabel": "Explore partnership →"
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "From site survey to commissioning.",
+      "items": [
+        {
+          "eyebrow": "01 / Discovery",
+          "title": "Site assessment",
+          "text": "We evaluate electrical capacity, layout and expected traffic to size the right solution."
+        },
+        {
+          "eyebrow": "02 / Design",
+          "title": "Solution design",
+          "text": "Charger selection, placement, cable routing and network integration."
+        },
+        {
+          "eyebrow": "03 / Deployment",
+          "title": "Install & commission",
+          "text": "Certified installation, testing and handover with operator training."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to power your next mile with Korol?",
+      "subtitle": "Tell us about your location. Our franchise team will call you within two working days."
     }
   },
   "business": {
     "hero": {
-      "eyebrow": "Commercial Hubs",
-      "title": "Built for high-uptime sites & fleets.",
-      "subtitle": "Turn open parking bays into sleek, revenue-generating fast-charging canopies.",
+      "eyebrow": "Business partnerships",
+      "title": "Partner with KOROL.",
+      "subtitle": "We're building a network of sites, fleets and operators across the region.",
       "benefits": [
         {
-          "title": "Retail & plaza owners",
-          "text": "Attract EV SUV drivers with a bright, weather-protected canopy hub and effortless tap-to-charge."
+          "title": "Site owners",
+          "text": "Turn unused parking into a revenue-generating charging destination."
         },
         {
-          "title": "Fleet depot operators",
-          "text": "High-speed dual-port towers engineered for rapid shift turnarounds and automated depot load management."
+          "title": "Fleet operators",
+          "text": "Depot charging designed around your duty cycles and shift patterns."
         },
         {
-          "title": "Highway hospitality",
-          "text": "Dusk-to-dawn illuminated bays give long-distance travelers a safe, premium 240 kW stop."
+          "title": "Distributors",
+          "text": "Introduce the KOROL mobility and charging lineup to your market."
         },
         {
-          "title": "Turnkey O&M partners",
-          "text": "Remote diagnostics, automated firmware updates, and modular power cabinets simplify uptime."
+          "title": "Deployment partners",
+          "text": "Join our certified installer and service network."
         }
       ]
     },
     "form": {
-      "eyebrow": "Site Enquiry",
-      "title": "Scope your charging hub."
+      "eyebrow": "Enquiry",
+      "title": "Tell us about your project."
     }
   },
   "about": {
     "hero": {
       "eyebrow": "About KOROL",
-      "title": "Charging that feels effortless.",
-      "subtitle": "We design hardware, canopies, and connected software as one cohesive experience — so plugging in feels as natural as parking.",
+      "title": "Cleaner mobility. A brighter future.",
+      "subtitle": "KOROL is developing an electric mobility vision that connects vehicles, charging access and digital services.",
       "values": [
         {
-          "eyebrow": "01 / Ergonomics",
-          "title": "Zero cable struggle",
-          "text": "Balanced holsters and flexible liquid-cooled lines make reaching any vehicle port clean and intuitive."
+          "eyebrow": "01 / Vision",
+          "title": "Cleaner cities",
+          "text": "Electrifying everyday mobility reduces emissions, noise and operating costs."
         },
         {
-          "eyebrow": "02 / Clarity",
-          "title": "Visual feedback everywhere",
-          "text": "From the tower screen to the cyan port halo and mobile app, you always know your session status."
+          "eyebrow": "02 / Approach",
+          "title": "Pilot-first",
+          "text": "We start with focused locations and expand based on real customer demand."
         },
         {
-          "eyebrow": "03 / Reliability",
-          "title": "Built for every hour",
-          "text": "Weather-sealed enclosures and illuminated canopies keep hubs dependable from midday sun to sunset."
+          "eyebrow": "03 / Commitment",
+          "title": "Long-term",
+          "text": "We build infrastructure that serves riders, drivers and operators for years."
         }
       ]
     },
     "mission": {
-      "eyebrow": "Our Mission",
-      "title": "Make every charge feel like the future.",
-      "text": "By uniting industrial-grade 240 kW towers, clean architectural canopies, and live mobile telemetry, KOROL turns everyday EV charging into a seamless ritual."
+      "eyebrow": "Our mission",
+      "title": "Connect vehicles, charging and people.",
+      "text": "We're building the infrastructure and software that make electric mobility the easiest choice, not the hardest, for every rider, driver and operator."
     }
   },
   "app": {
     "hero": {
-      "eyebrow": "The KOROL App",
-      "title": "Your charging, everywhere.",
-      "subtitle": "A single app for finding stations, planning trips, and managing sessions across the KOROL network.",
+      "eyebrow": "Coming soon",
+      "title": "Charge with the Korol app",
+      "subtitle": "Live availability, smart routing and simple payments in one place. The Korol app is launching soon.",
       "benefits": [
         {
-          "title": "Live bay availability",
-          "text": "See open cyan holsters and real-time kW capacity before arriving."
+          "title": "Download and sign up",
+          "text": "Quick onboarding in minutes."
         },
         {
-          "title": "Tap or remote start",
-          "text": "Unlock the connector with NFC at the tower or a single swipe in the app."
+          "title": "Find a charger near you",
+          "text": "Search, filter and navigate with ease."
         },
         {
-          "title": "Real-time cable telemetry",
-          "text": "Monitor battery % curve, cable temperature, and delivered kWh live."
-        },
-        {
-          "title": "Seamless auto-billing",
-          "text": "Instant digital receipts and unified fleet invoicing on session completion."
+          "title": "Plug, play and go",
+          "text": "Scan the QR code, start charging and pay by UPI or wallet."
         }
       ]
     }
@@ -429,37 +398,24 @@
   "footer": {
     "brand": {
       "name": "KOROL",
-      "tagline": "Connected EV fast charging — smart dual-port towers, covered hubs, and live telemetry.",
-      "socials": [
-        {
-          "label": "in",
-          "url": "#"
-        },
-        {
-          "label": "X",
-          "url": "#"
-        },
-        {
-          "label": "YT",
-          "url": "#"
-        }
-      ],
+      "tagline": "Reign every road.",
+      "socials": [],
       "logoUrl": ""
     },
     "explore": {
       "title": "Explore",
       "links": [
         {
-          "label": "Supported EVs",
+          "label": "Home",
+          "nav": "home"
+        },
+        {
+          "label": "Our EVs",
           "nav": "vehicles"
         },
         {
-          "label": "Canopy Hardware",
+          "label": "Charging",
           "nav": "charging"
-        },
-        {
-          "label": "KOROL Connect",
-          "nav": "app"
         }
       ]
     },
@@ -467,35 +423,31 @@
       "title": "Company",
       "links": [
         {
-          "label": "About KOROL",
-          "nav": "about"
-        },
-        {
-          "label": "Commercial Hubs",
+          "label": "Business",
           "nav": "business"
         },
         {
-          "label": "Site Enquiry",
-          "nav": "contact"
+          "label": "About Us",
+          "nav": "about"
         }
       ]
     },
     "contact": {
-      "title": "Get in touch",
+      "title": "Location",
       "links": [
         {
-          "label": "hello@korol.example",
+          "label": "Pondicherry, India",
           "nav": "contact"
         },
         {
-          "label": "Scope a canopy hub",
+          "label": "Become a partner",
           "nav": "contact"
         }
       ]
     },
     "copyright": {
-      "name": "KOROL",
-      "legal": "Privacy · Terms"
+      "name": "Korol",
+      "legal": "Reign every road. · Pondicherry, India"
     }
   },
   "typography": {

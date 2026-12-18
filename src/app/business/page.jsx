@@ -1,5 +1,6 @@
 import { getSiteContent } from '../../lib/getSiteContent';
 import { SiteShell } from '../../components/SiteShell';
+import { SubpageHero } from '../../components/SubpageHero';
 import { BusinessSection } from '../../components/BusinessSection';
 import { ContactSection } from '../../components/ContactSection';
 
@@ -12,6 +13,14 @@ export default async function BusinessPage() {
 
   return (
     <SiteShell footer={content.footer}>
+      <SubpageHero
+        crumb="Business"
+        eyebrow={content.business.hero.eyebrow}
+        title={content.business.hero.title}
+        subtitle={content.business.hero.subtitle}
+        actionHref="/contact"
+        actionLabel="Become a partner"
+      />
       <BusinessSection
         business={content.business.hero}
         testimonials={content.home.testimonials}

@@ -27,37 +27,35 @@ export function StatsAndPartners({ stats, partners, features, interlude }) {
 
           {wheelItems.length > 0 && (
             <div className="partners-wheel-wrap" aria-label="Trusted Partners">
-              <div className="partners-wheel">
-                <div className="partners-wheel__glow" aria-hidden="true" />
-                <div className="partners-wheel__heading">
-                  {partners.eyebrow && <span className="eyebrow">{partners.eyebrow}</span>}
-                  <h2>
-                    {partners.title}{' '}
-                    <span className="partners-wheel__heart" aria-hidden="true">♥</span>
-                  </h2>
-                </div>
+              <div className="partners-wheel__glow" aria-hidden="true" />
+              <div className="partners-wheel__heading">
+                {partners.eyebrow && <span className="eyebrow">{partners.eyebrow}</span>}
+                <h2>
+                  {partners.title}{' '}
+                  <span className="partners-wheel__heart" aria-hidden="true">♥</span>
+                </h2>
+              </div>
 
-                <div className="partners-wheel__ring">
-                  {wheelItems.map((p, idx) => {
-                    const angle = (360 / wheelItems.length) * idx;
-                    return (
-                      <div
-                        className={`partners-wheel__card${p.isPlaceholder ? ' is-placeholder' : ''}`}
-                        key={`${p.name}-${idx}`}
-                        style={{ '--orbit-angle': `${angle}deg` }}
-                      >
-                        {p.logoUrl ? (
-                          <div className="partners-wheel__brand">
-                            <img src={p.logoUrl} alt={p.name} width={24} height={24} />
-                            <span>{p.name}</span>
-                          </div>
-                        ) : (
-                          <span className="partners-wheel__placeholder">{p.name}</span>
-                        )}
-                      </div>
-                    );
-                  })}
-                </div>
+              <div className="partners-wheel__ring">
+                {wheelItems.map((p, idx) => {
+                  const angle = (360 / wheelItems.length) * idx;
+                  return (
+                    <div
+                      className={`partners-wheel__card${p.isPlaceholder ? ' is-placeholder' : ''}`}
+                      key={`${p.name}-${idx}`}
+                      style={{ '--orbit-angle': `${angle}deg` }}
+                    >
+                      {p.logoUrl ? (
+                        <div className="partners-wheel__brand">
+                          <img src={p.logoUrl} alt={p.name} width={24} height={24} />
+                          <span>{p.name}</span>
+                        </div>
+                      ) : (
+                        <span className="partners-wheel__placeholder">{p.name}</span>
+                      )}
+                    </div>
+                  );
+                })}
               </div>
             </div>
           )}

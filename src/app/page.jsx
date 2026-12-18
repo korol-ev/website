@@ -3,6 +3,9 @@ import { SiteShell } from '../components/SiteShell';
 import { HeroScroll } from '../components/HeroScroll';
 import { StatsAndPartners } from '../components/StatsAndPartners';
 import { AppShowcase } from '../components/AppShowcase';
+import { CalculatorSection } from '../components/CalculatorSection';
+import { ImpactSection } from '../components/ImpactSection';
+import { TestimonialsSection } from '../components/TestimonialsSection';
 import { ContactSection } from '../components/ContactSection';
 
 export default async function HomePage() {
@@ -17,6 +20,9 @@ export default async function HomePage() {
         features={content.home.features}
       />
       <AppShowcase app={content.home.app} />
+      <CalculatorSection />
+      <ImpactSection impact={content.home.technology} />
+      <TestimonialsSection testimonials={content.home.testimonials} />
       <ContactSection
         cta={content.home.cta}
         vehiclesCtaSubtitle={content.vehicles.cta.subtitle}

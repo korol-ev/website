@@ -1,5 +1,6 @@
 import { getSiteContent } from '../../lib/getSiteContent';
 import { SiteShell } from '../../components/SiteShell';
+import { SubpageHero } from '../../components/SubpageHero';
 import { ChargingSection } from '../../components/ChargingSection';
 
 export const metadata = {
@@ -11,6 +12,14 @@ export default async function ChargingPage() {
 
   return (
     <SiteShell footer={content.footer}>
+      <SubpageHero
+        crumb="Charging"
+        eyebrow={content.home.charging.eyebrow}
+        title={content.home.charging.title}
+        subtitle={content.home.charging.subtitle}
+        actionHref="/contact"
+        actionLabel="Host a charger"
+      />
       <ChargingSection
         stations={content.home.chargingStations}
         charging={content.home.charging}

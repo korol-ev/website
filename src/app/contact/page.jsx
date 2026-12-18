@@ -1,5 +1,6 @@
 import { getSiteContent } from '../../lib/getSiteContent';
 import { SiteShell } from '../../components/SiteShell';
+import { SubpageHero } from '../../components/SubpageHero';
 import { ContactSection } from '../../components/ContactSection';
 
 export const metadata = {
@@ -11,6 +12,12 @@ export default async function ContactPage() {
 
   return (
     <SiteShell footer={content.footer}>
+      <SubpageHero
+        crumb="Contact"
+        eyebrow={content.home.cta.eyebrow}
+        title={content.home.cta.title}
+        subtitle={content.home.cta.subtitle}
+      />
       <ContactSection
         cta={content.home.cta}
         vehiclesCtaSubtitle={content.vehicles.cta.subtitle}

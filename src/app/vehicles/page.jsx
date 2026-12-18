@@ -1,5 +1,6 @@
 import { getSiteContent } from '../../lib/getSiteContent';
 import { SiteShell } from '../../components/SiteShell';
+import { SubpageHero } from '../../components/SubpageHero';
 import { VehiclesSection } from '../../components/VehiclesSection';
 import { ContactSection } from '../../components/ContactSection';
 
@@ -12,6 +13,14 @@ export default async function VehiclesPage() {
 
   return (
     <SiteShell footer={content.footer}>
+      <SubpageHero
+        crumb="Our EVs"
+        eyebrow={content.vehicles.hero.eyebrow}
+        title={content.vehicles.hero.title}
+        subtitle={content.vehicles.hero.subtitle}
+        actionHref="/contact"
+        actionLabel={content.home.vehicles?.buttonLabel || 'Become a partner'}
+      />
       <VehiclesSection
         vehicles={content.vehicles.hero}
         buttonLabel={content.home.vehicles?.buttonLabel || 'Become a partner'}

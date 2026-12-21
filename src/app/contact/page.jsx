@@ -3,6 +3,8 @@ import { SiteShell } from '../../components/SiteShell';
 import { SubpageHero } from '../../components/SubpageHero';
 import { ContactSection } from '../../components/ContactSection';
 
+export const dynamic = 'force-dynamic';
+
 export const metadata = {
   title: 'Contact | KOROL'
 };

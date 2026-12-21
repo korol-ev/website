@@ -12,6 +12,11 @@ export const metadata = {
   title: 'KOROL | EV Charging Network in India',
   description:
     'Charge your two-wheeler, three-wheeler or electric car with a smarter, simpler charging experience. Built for everyday rides and journeys beyond the city.',
+  icons: {
+    icon: '/favicon.png?v=2',
+    shortcut: '/favicon.png?v=2',
+    apple: '/favicon.png?v=2'
+  },
   openGraph: {
     title: 'KOROL | EV Charging Network in India',
     description:

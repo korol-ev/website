@@ -20,3 +20,29 @@ export async function GET() {
     );
   }
 }
+
+export async function PUT(request) {
+  try {
+    const body = await request.json();
+    if (!body || typeof body !== 'object' || Array.isArray(body)) {
+      return NextResponse.json(
+        { ok: false, error: 'Invalid content payload.' },
+        { status: 400 }
+      );
+    }
+
+    const contentPath = path.join(process.cwd(), 'content.json');
+    await fs.writeFile(contentPath, `${JSON.stringify(body, null, 2)}\n`, 'utf8');
+
+    return NextResponse.json(
+      { ok: true, data: body },
+      { headers: { 'Cache-Control': 'no-store' } }
+    );
+  } catch (err) {
+    console.error('Failed to save content.json:', err);
+    return NextResponse.json(
+      { ok: false, error: 'Could not save site content.' },
+      { status: 500 }
+    );
+  }
+}

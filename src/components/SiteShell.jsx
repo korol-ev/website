@@ -21,12 +21,16 @@ export function SiteShell({ footer, showFrameStage = false, children }) {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     gsap.registerPlugin(ScrollTrigger);
+    ScrollTrigger.config({ ignoreMobileResize: true });
+
+    const isTouchOrSmall =
+      window.matchMedia('(pointer: coarse)').matches || window.innerWidth <= 768;
+    if (isTouchOrSmall) return;
 
     const lenis = new Lenis({
       lerp: 0.07,
       smoothWheel: true,
       wheelMultiplier: 0.9,
-      touchMultiplier: 1.15,
       anchors: true
     });
 

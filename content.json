@@ -80,27 +80,27 @@
       "items": [
         {
           "power": "240 kW",
-          "title": "Ultra-Fast DC",
-          "desc": "Highway corridor charging for rapid long-distance journeys.",
-          "imageUrl": "assets/images/1792569566392-k1.png"
+          "title": "KOROL 240 kW CCS2",
+          "desc": "Highway corridor ultra-fast dual-gun charging for rapid long-distance journeys.",
+          "imageUrl": "assets/images/korol-240kw.jpg"
         },
         {
           "power": "180 kW",
-          "title": "Fast DC",
-          "desc": "Public fast charging for high-turnover city locations.",
-          "imageUrl": "assets/images/1792569601109-k3.png"
+          "title": "KOROL 180 kW CCS2",
+          "desc": "High-power dual-gun fast charging for high-turnover city locations.",
+          "imageUrl": "assets/images/korol-180kw.jpg"
         },
         {
           "power": "120 kW",
-          "title": "Standard DC",
-          "desc": "Everyday fast top-ups for urban commuters and fleets.",
-          "imageUrl": "assets/images/1792569639369-k2.png"
+          "title": "KOROL 120 kW CCS2",
+          "desc": "Everyday rapid dual-gun top-ups for urban commuters and fleets.",
+          "imageUrl": "assets/images/korol-120kw.jpg"
         },
         {
           "power": "60 kW",
-          "title": "Destination AC",
-          "desc": "Workplace and retail charging for longer parking periods.",
-          "imageUrl": "assets/images/1792569654450-k5.png"
+          "title": "KOROL 60 kW CCS2",
+          "desc": "City hub and commercial fleet charging for longer parking periods.",
+          "imageUrl": "assets/images/korol-60kw.jpg"
         }
       ]
     },
@@ -308,6 +308,125 @@
           "eyebrow": "03 / Deployment",
           "title": "Install & commission",
           "text": "Certified installation, testing and handover with operator training."
+        }
+      ]
+    },
+    "products": {
+      "eyebrow": "Charging Hardware",
+      "title": "AC, DC Fast & Ultra-Fast Chargers",
+      "subtitle": "Hover over any charger to inspect full technical specifications, connector architecture, and deployment applications.",
+      "items": [
+        {
+          "id": "flow-7",
+          "series": "AC Commercial",
+          "name": "Flow 7",
+          "power": "7.4 kW",
+          "summary": "Compact single-phase AC charger for workplaces, apartments, and retail parking.",
+          "imageUrl": "assets/images/1792569654450-k5.png",
+          "specs": [
+            { "label": "Output", "value": "7.4 kW (Single-Phase AC)" },
+            { "label": "Connector", "value": "Type 2 AC" },
+            { "label": "Protocol", "value": "OCPP 2.0.1 / 1.6J" },
+            { "label": "Mounting", "value": "Wall-box or Pedestal" },
+            { "label": "Access", "value": "RFID & Smart App Control" },
+            { "label": "Best For", "value": "Offices, Residential & Retail" }
+          ]
+        },
+        {
+          "id": "flow-11",
+          "series": "AC Commercial",
+          "name": "Flow 11",
+          "power": "11 kW",
+          "summary": "Three-phase AC commercial charger built for corporate campuses and long-stay bays.",
+          "imageUrl": "assets/images/1792569654450-k5.png",
+          "specs": [
+            { "label": "Output", "value": "11 kW (415V, 16A Three-Phase)" },
+            { "label": "Connector", "value": "Type 2 AC" },
+            { "label": "Protocol", "value": "OCPP 2.0.1 Open Architecture" },
+            { "label": "Mounting", "value": "Wall-box or Pedestal" },
+            { "label": "Compliance", "value": "BIS & CMVR Approved" },
+            { "label": "Best For", "value": "Corporate & Commercial Parking" }
+          ]
+        },
+        {
+          "id": "flow-22",
+          "series": "AC Commercial",
+          "name": "Flow 22",
+          "power": "22 kW",
+          "summary": "High-output AC charging for fleet depots, malls, and high-utilization parking decks.",
+          "imageUrl": "assets/images/1792569654450-k5.png",
+          "specs": [
+            { "label": "Output", "value": "22 kW (Three-Phase AC)" },
+            { "label": "Connector", "value": "Type 2 AC" },
+            { "label": "Protocol", "value": "OCPP 2.0.1 / CMS Ready" },
+            { "label": "Access", "value": "RFID, QR & Mobile App" },
+            { "label": "Mounting", "value": "Wall-box or Pedestal" },
+            { "label": "Best For", "value": "Fleet Depots & Public Decks" }
+          ]
+        },
+        {
+          "id": "storm-30",
+          "series": "DC Fast",
+          "name": "Storm 30",
+          "power": "30 kW",
+          "summary": "Compact dual-gun DC fast charger for urban hubs, dealerships, and commercial fleets.",
+          "imageUrl": "assets/images/1792569639369-k2.png",
+          "specs": [
+            { "label": "Output", "value": "30 kW DC Fast" },
+            { "label": "Connectors", "value": "Dual CCS2 Charging Guns" },
+            { "label": "Enclosure", "value": "IP54 / IK10 Industrial Steel" },
+            { "label": "Protocol", "value": "OCPP 2.0.1" },
+            { "label": "Compliance", "value": "BIS & CMVR Approved" },
+            { "label": "Best For", "value": "Urban Hubs & Fleet Yards" }
+          ]
+        },
+        {
+          "id": "storm-60",
+          "series": "DC Fast",
+          "name": "Storm 60",
+          "power": "60 kW",
+          "summary": "High-throughput DC fast charger engineered for highway corridors and public hubs.",
+          "imageUrl": "assets/images/1792569639369-k2.png",
+          "specs": [
+            { "label": "Output", "value": "60 kW DC Fast" },
+            { "label": "Connectors", "value": "Dual CCS2 Charging Guns" },
+            { "label": "Enclosure", "value": "IP54 / IK10 Ruggedized Steel" },
+            { "label": "Protocol", "value": "OCPP 2.0.1" },
+            { "label": "Compliance", "value": "BIS & CMVR Approved" },
+            { "label": "Best For", "value": "Highways & Public Hubs" }
+          ]
+        },
+        {
+          "id": "storm-120",
+          "series": "DC Fast",
+          "name": "Storm 120",
+          "power": "120 kW",
+          "summary": "Rapid dual-gun DC fast charger built for busy highway corridors and transit depots.",
+          "imageUrl": "assets/images/1792569601109-k3.png",
+          "specs": [
+            { "label": "Output", "value": "120 kW DC Fast" },
+            { "label": "Connectors", "value": "Dual CCS2 Charging Guns" },
+            { "label": "Enclosure", "value": "IP54 / IK10 Ruggedized Steel" },
+            { "label": "Protocol", "value": "OCPP 2.0.1 / CMS Ready" },
+            { "label": "Compliance", "value": "BIS & CMVR Approved" },
+            { "label": "Best For", "value": "Corridors & Transport Depots" }
+          ]
+        },
+        {
+          "id": "blaze-240",
+          "series": "DC Ultra-Fast",
+          "name": "Blaze 240",
+          "power": "240 kW+",
+          "summary": "Modular ultra-fast charging with liquid-cooled guns for e-buses, trucks & mega hubs.",
+          "imageUrl": "assets/images/1792569566392-k1.png",
+          "specs": [
+            { "label": "Output", "value": "240 kW+ Modular DC" },
+            { "label": "Connectors", "value": "Liquid-Cooled Dual CCS2" },
+            { "label": "Architecture", "value": "Dynamic Power Sharing" },
+            { "label": "Enclosure", "value": "IP54 / IK10 Heavy-Duty Steel" },
+            { "label": "Protocol", "value": "OCPP 2.0.1" },
+            { "label": "Best For", "value": "E-Buses, Trucks & Transit Hubs" }
+          ]
         }
       ]
     },

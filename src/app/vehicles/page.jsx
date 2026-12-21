@@ -4,6 +4,8 @@ import { SubpageHero } from '../../components/SubpageHero';
 import { VehiclesSection } from '../../components/VehiclesSection';
 import { ContactSection } from '../../components/ContactSection';
 
+export const dynamic = 'force-dynamic';
+
 export const metadata = {
   title: 'Our EVs | KOROL'
 };

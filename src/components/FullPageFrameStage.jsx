@@ -19,8 +19,10 @@ export function FullPageFrameStage({ storySelector = '#korol-story' }) {
     if (!canvas || !storyEl) return;
 
     gsap.registerPlugin(ScrollTrigger);
+    ScrollTrigger.config({ ignoreMobileResize: true });
 
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const isMobile = window.matchMedia('(max-width: 768px), (pointer: coarse)').matches;
     const ctx = canvas.getContext('2d', { alpha: false, desynchronized: true });
     const frames = new Array(TOTAL_FRAMES + 1);
     const loaded = new Array(TOTAL_FRAMES + 1).fill(false);
@@ -30,8 +32,11 @@ export function FullPageFrameStage({ storySelector = '#korol-story' }) {
     let lastDrawn = -1;
     let destroyed = false;
 
-    const decodeWidth = 1920;
+    const maxCanvasWidth = isMobile ? 1280 : 1920;
+    const decodeWidth = maxCanvasWidth;
     const canBitmap = typeof createImageBitmap === 'function';
+    let lastViewportW = 0;
+    let lastViewportH = 0;
 
     function findNearestLoaded(idx) {
       if (loaded[idx] && frames[idx]) return frames[idx];
@@ -57,7 +62,8 @@ export function FullPageFrameStage({ storySelector = '#korol-story' }) {
       const scale = Math.max(cw / iw, ch / ih);
       const dw = iw * scale;
       const dh = ih * scale;
-      const dx = (cw - dw) * 0.5;
+      const focusX = ch > cw * 1.05 ? 0.78 : 0.5;
+      const dx = (cw - dw) * focusX;
       const dy = (ch - dh) * 0.5;
 
       ctx.drawImage(img, dx, dy, dw, dh);
@@ -65,11 +71,25 @@ export function FullPageFrameStage({ storySelector = '#korol-story' }) {
     }
 
     function resizeCanvas() {
-      // Keep full 1080p sharpness up to 1920px wide without wasting 4K fill rate
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-      const rawW = Math.round(window.innerWidth * dpr);
-      const rawH = Math.round(window.innerHeight * dpr);
-      const downscale = rawW > 1920 ? 1920 / rawW : 1;
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
+      // Ignore small height-only resizes on mobile caused by address bar collapsing/expanding
+      if (
+        isMobile &&
+        lastViewportW > 0 &&
+        Math.abs(vw - lastViewportW) <= 2 &&
+        Math.abs(vh - lastViewportH) < 140
+      ) {
+        return;
+      }
+      lastViewportW = vw;
+      lastViewportH = vh;
+
+      // Cap DPR & resolution on mobile to prevent GPU/RAM pressure while keeping full-screen cover sharp
+      const dpr = isMobile ? Math.min(window.devicePixelRatio || 1, 1.25) : Math.min(window.devicePixelRatio || 1, 1.5);
+      const rawW = Math.round(vw * dpr);
+      const rawH = Math.round(vh * dpr);
+      const downscale = rawW > maxCanvasWidth ? maxCanvasWidth / rawW : 1;
       const w = Math.max(1, Math.round(rawW * downscale));
       const h = Math.max(1, Math.round(rawH * downscale));
 
@@ -126,7 +146,19 @@ export function FullPageFrameStage({ storySelector = '#korol-story' }) {
         const blob = await res.blob();
         if (destroyed) return;
 
-        const bitmap = await createImageBitmap(blob);
+        let bitmap;
+        if (isMobile) {
+          try {
+            bitmap = await createImageBitmap(blob, {
+              resizeWidth: decodeWidth,
+              resizeQuality: 'medium'
+            });
+          } catch {
+            bitmap = await createImageBitmap(blob);
+          }
+        } else {
+          bitmap = await createImageBitmap(blob);
+        }
         markLoaded(idx, bitmap, onReady);
       } catch {
         loadImageFallback(idx, onReady);
@@ -142,9 +174,11 @@ export function FullPageFrameStage({ storySelector = '#korol-story' }) {
 
     if (!reducedMotion) {
       // Progressive keyframe-stride queue, dynamically prioritizing frames near current scroll
+      // On mobile, stride by 3 (65 frames) to cut memory & bandwidth by ~3x while staying fluid
       const queue = [];
       const queued = new Set([1]);
-      for (const stride of [12, 6, 3, 1]) {
+      const strides = isMobile ? [12, 6, 3] : [12, 6, 3, 1];
+      for (const stride of strides) {
         for (let i = 1; i <= TOTAL_FRAMES; i += stride) {
           if (!queued.has(i)) {
             queued.add(i);
@@ -152,9 +186,13 @@ export function FullPageFrameStage({ storySelector = '#korol-story' }) {
           }
         }
       }
+      if (!queued.has(TOTAL_FRAMES)) {
+        queued.add(TOTAL_FRAMES);
+        queue.push(TOTAL_FRAMES);
+      }
 
       let active = 0;
-      const CONCURRENCY = 10;
+      const CONCURRENCY = isMobile ? 4 : 10;
 
       function pickNextIndex() {
         if (queue.length === 0) return null;
@@ -207,7 +245,7 @@ export function FullPageFrameStage({ storySelector = '#korol-story' }) {
             trigger: storyEl,
             start: 'top top',
             end: 'bottom bottom',
-            scrub: 0.6,
+            scrub: isMobile ? 0.25 : 0.6,
             invalidateOnRefresh: true,
             onUpdate: () => {
               currentFrame = state.frame;

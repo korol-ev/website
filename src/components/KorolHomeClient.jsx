@@ -30,17 +30,21 @@ export function KorolHomeClient({ initialContent }) {
     document.body.classList.add('is-ready');
   }, []);
 
-  // Silky-smooth scroll inertia locked 1:1 with GSAP ScrollTrigger
+  // Silky-smooth scroll inertia locked 1:1 with GSAP ScrollTrigger (desktop only; mobile uses native touch momentum)
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     gsap.registerPlugin(ScrollTrigger);
+    ScrollTrigger.config({ ignoreMobileResize: true });
+
+    const isTouchOrSmall =
+      window.matchMedia('(pointer: coarse)').matches || window.innerWidth <= 768;
+    if (isTouchOrSmall) return;
 
     const lenis = new Lenis({
       lerp: 0.07,
       smoothWheel: true,
       wheelMultiplier: 0.9,
-      touchMultiplier: 1.15,
       anchors: true
     });
 

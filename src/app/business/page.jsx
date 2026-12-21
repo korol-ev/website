@@ -4,6 +4,8 @@ import { SubpageHero } from '../../components/SubpageHero';
 import { BusinessSection } from '../../components/BusinessSection';
 import { ContactSection } from '../../components/ContactSection';
 
+export const dynamic = 'force-dynamic';
+
 export const metadata = {
   title: 'Business | KOROL'
 };
